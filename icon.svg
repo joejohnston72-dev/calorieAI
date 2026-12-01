@@ -1,19 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- ARC family mark, Fuel pillar: sand arc on a graphite tile (see arc/BRANDING.md §4) -->
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2227"/><stop offset="1" stop-color="#121417"/></linearGradient>
-    <radialGradient id="wash" cx="0.72" cy="0.22" r="0.7"><stop offset="0" stop-color="#d6b48e" stop-opacity="0.16"/><stop offset="1" stop-color="#d6b48e" stop-opacity="0"/></radialGradient>
-    <linearGradient id="sand" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#c29f78"/><stop offset="1" stop-color="#ead2b4"/></linearGradient>
-    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#05070a" flood-opacity="0.55"/></filter>
-  </defs>
-  <rect width="512" height="512" fill="url(#bg)"/>
-  <rect width="512" height="512" fill="url(#wash)"/>
-  <g filter="url(#sh)">
-    <!-- 3/4 arc: the ARC stroke, read as a fuel ring -->
-    <circle cx="256" cy="256" r="132" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="44"/>
-    <circle cx="256" cy="256" r="132" fill="none" stroke="url(#sand)" stroke-width="44" stroke-linecap="round"
-      stroke-dasharray="622 830" transform="rotate(-90 256 256)"/>
-    <!-- mist dot: the family's primary accent -->
-    <circle cx="256" cy="256" r="30" fill="#9fb8cc"/>
-  </g>
-</svg>
+<!-- ARC family mark, Fuel pillar: glass sprout bowl, warm yellow glass -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><defs>
+<linearGradient id="bg75" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD36B" stop-opacity="1"/><stop offset="1" stop-color="#F0861F" stop-opacity="1"/></linearGradient>
+<radialGradient id="hg75" cx=".5" cy="0" r=".85"><stop offset="0" stop-color="#fff" stop-opacity="0.32"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="lg75" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.95"/><stop offset="1" stop-color="#fff" stop-opacity="0.6"/></linearGradient>
+<linearGradient id="sg75" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rg75" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+<filter id="fg75" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4"/></filter>
+</defs>
+<rect width="100" height="100" fill="url(#bg75)"/><rect width="100" height="100" fill="url(#hg75)"/>
+<g transform="translate(50 50) scale(0.82) translate(-50 -50) "><g filter="url(#fg75)" transform="translate(0 3)" opacity="0.28"><path d="M48 50C40 46 33 39 33 30C42 30 48 38 48 50Z" fill="#000" /><path d="M50 50C44 40 46 27 59 22C63 33 59 43 50 50Z" fill="#000" /><path d="M22 50H78C78 66 66 78 50 78C34 78 22 66 22 50Z" fill="#000" /></g>
+<path d="M48 50C40 46 33 39 33 30C42 30 48 38 48 50Z" fill="url(#lg75)" /><path d="M50 50C44 40 46 27 59 22C63 33 59 43 50 50Z" fill="url(#lg75)" /><path d="M22 50H78C78 66 66 78 50 78C34 78 22 66 22 50Z" fill="url(#lg75)" /><path d="M48 50C40 46 33 39 33 30C42 30 48 38 48 50Z" fill="url(#sg75)" /><path d="M50 50C44 40 46 27 59 22C63 33 59 43 50 50Z" fill="url(#sg75)" /><path d="M22 50H78C78 66 66 78 50 78C34 78 22 66 22 50Z" fill="url(#sg75)" /><path d="M48 50C40 46 33 39 33 30C42 30 48 38 48 50Z" fill="none" stroke="url(#rg75)" stroke-width="1.1"/><path d="M50 50C44 40 46 27 59 22C63 33 59 43 50 50Z" fill="none" stroke="url(#rg75)" stroke-width="1.1"/><path d="M22 50H78C78 66 66 78 50 78C34 78 22 66 22 50Z" fill="none" stroke="url(#rg75)" stroke-width="1.1"/></g></svg>
